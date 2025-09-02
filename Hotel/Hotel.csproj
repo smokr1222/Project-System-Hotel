@@ -1,0 +1,318 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B1153BF3-160B-4A87-8266-2A6ECD84DA63}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Hotel</RootNamespace>
+    <AssemblyName>Hotel</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2, Version=2.0.4.6, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.6\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="contextt\appdbcontext.cs" />
+    <Compile Include="frmLoginScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLoginScreen.Designer.cs">
+      <DependentUpon>frmLoginScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmHome.Designer.cs">
+      <DependentUpon>frmHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageReversation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageReversation.Designer.cs">
+      <DependentUpon>frmManageReversation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageRoom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageRoom.Designer.cs">
+      <DependentUpon>frmManageRoom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmPersonnelMang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmPersonnelMang.Designer.cs">
+      <DependentUpon>FrmPersonnelMang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmAboutSystem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmAboutSystem.Designer.cs">
+      <DependentUpon>FrmAboutSystem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmAccountMang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmAccountMang.Designer.cs">
+      <DependentUpon>FrmAccountMang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmAddNewEmployee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmAddNewEmployee.Designer.cs">
+      <DependentUpon>FrmAddNewEmployee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmAddNewReservation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmAddNewReservation.Designer.cs">
+      <DependentUpon>FrmAddNewReservation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmAddNewRoom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmAddNewRoom.Designer.cs">
+      <DependentUpon>FrmAddNewRoom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202411141832350_InitialCreate.cs" />
+    <Compile Include="Migrations\202411141832350_InitialCreate.designer.cs">
+      <DependentUpon>202411141832350_InitialCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202411142318059_tablse.cs" />
+    <Compile Include="Migrations\202411142318059_tablse.designer.cs">
+      <DependentUpon>202411142318059_tablse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202411142320447_tablseusers.cs" />
+    <Compile Include="Migrations\202411142320447_tablseusers.designer.cs">
+      <DependentUpon>202411142320447_tablseusers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202411151851344_Reservation_relestion_one_many.cs" />
+    <Compile Include="Migrations\202411151851344_Reservation_relestion_one_many.designer.cs">
+      <DependentUpon>202411151851344_Reservation_relestion_one_many.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202411151902124_Reservat_notmab.cs" />
+    <Compile Include="Migrations\202411151902124_Reservat_notmab.designer.cs">
+      <DependentUpon>202411151902124_Reservat_notmab.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202411151926197_Reservat_total_price.cs" />
+    <Compile Include="Migrations\202411151926197_Reservat_total_price.designer.cs">
+      <DependentUpon>202411151926197_Reservat_total_price.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202411152016319_EmployeeTable.cs" />
+    <Compile Include="Migrations\202411152016319_EmployeeTable.designer.cs">
+      <DependentUpon>202411152016319_EmployeeTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\Configuration.cs" />
+    <Compile Include="Model\Employee.cs" />
+    <Compile Include="Model\Reservationss.cs" />
+    <Compile Include="Model\Rooms.cs" />
+    <Compile Include="Model\users.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmLoginScreen.resx">
+      <DependentUpon>frmLoginScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmHome.resx">
+      <DependentUpon>frmHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageReversation.resx">
+      <DependentUpon>frmManageReversation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageRoom.resx">
+      <DependentUpon>frmManageRoom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPersonnelMang.resx">
+      <DependentUpon>FrmPersonnelMang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmAboutSystem.resx">
+      <DependentUpon>FrmAboutSystem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmAccountMang.resx">
+      <DependentUpon>FrmAccountMang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmAddNewEmployee.resx">
+      <DependentUpon>FrmAddNewEmployee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmAddNewReservation.resx">
+      <DependentUpon>FrmAddNewReservation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmAddNewRoom.resx">
+      <DependentUpon>FrmAddNewRoom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202411141832350_InitialCreate.resx">
+      <DependentUpon>202411141832350_InitialCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202411142318059_tablse.resx">
+      <DependentUpon>202411142318059_tablse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202411142320447_tablseusers.resx">
+      <DependentUpon>202411142320447_tablseusers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202411151851344_Reservation_relestion_one_many.resx">
+      <DependentUpon>202411151851344_Reservation_relestion_one_many.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202411151902124_Reservat_notmab.resx">
+      <DependentUpon>202411151902124_Reservat_notmab.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202411151926197_Reservat_total_price.resx">
+      <DependentUpon>202411151926197_Reservat_total_price.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202411152016319_EmployeeTable.resx">
+      <DependentUpon>202411152016319_EmployeeTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\٢٠٢٤١١٠٨_٢٢٣٨٠٥.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Dashboard-bro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rb_3305.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\٢٠٢٤١١٠٦_١٣٤٦٢١.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\٢٠٢٤١١٠٩_٠٠٢٩٢٦.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\٢٠٢٤١١٠٩_٠٠٣٣٠٦.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\٢٠٢٤١١٠٩_٠٠٤٤٣٨.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Group 118.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Group 119.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\٢٠٢٤١١٠٩_٠١١٤٥٢.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\٢٠٢٤١١٠٦_١٣٤٦٢١1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\٢٠٢٤١١٠٩_٠٠٢٩٢٦1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\٢٠٢٤١١٠٩_٠٠٣٣٠٦1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\٢٠٢٤١١٠٩_٠٠٤٤٣٨1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Group 1181.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Group 1191.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\٢٠٢٤١١٠٩_٠١١٤٥٢1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Office management-cuate.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\qqqq.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Escape room-amico.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Accept tasks-amico.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\checkmark-16.ico" />
+    <Content Include="Resources\error-5-16.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" />
+</Project>

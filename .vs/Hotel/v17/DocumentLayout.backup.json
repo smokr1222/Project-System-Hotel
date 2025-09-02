@@ -1,0 +1,409 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|c:\\users\\alshaheen\\desktop\\hotel\\hotel\\frmpersonnelmang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmpersonnelmang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|c:\\users\\alshaheen\\desktop\\hotel\\hotel\\frmpersonnelmang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmpersonnelmang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|c:\\users\\alshaheen\\desktop\\hotel\\hotel\\frmaddnewroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmaddnewroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmloginscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmloginscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmloginscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmloginscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmmanageroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmmanageroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmmanagereversation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmmanagereversation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmaboutsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmaboutsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmaboutsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmaboutsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmaddnewemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmaddnewemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmaddnewemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmaddnewemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmaccountmang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmaccountmang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmaccountmang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmaccountmang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmaddnewreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmaddnewreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmaddnewreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmaddnewreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmmanagereversation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmmanagereversation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmaddnewroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmaddnewroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmmanageroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmmanageroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\frmaddnewreservation.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\frmaddnewreservation.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\model\\reservationss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\model\\reservationss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|C:\\Users\\AlShaheen\\Desktop\\Hotel\\hotel\\model\\rooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1153BF3-160B-4A87-8266-2A6ECD84DA63}|Hotel\\Hotel.csproj|solutionrelative:hotel\\model\\rooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 19,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmManageReversation.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmManageReversation.cs",
+              "RelativeDocumentMoniker": "Hotel\\frmManageReversation.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\source\\repos\\Hotel\\Hotel\\frmManageReversation.cs [Design]",
+              "RelativeToolTip": "..\\..\\source\\repos\\Hotel\\Hotel\\frmManageReversation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-01-25T19:29:40.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmAddNewReservation.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAddNewReservation.cs",
+              "RelativeDocumentMoniker": "Hotel\\FrmAddNewReservation.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\source\\repos\\Hotel\\Hotel\\FrmAddNewReservation.cs [Design]",
+              "RelativeToolTip": "..\\..\\source\\repos\\Hotel\\Hotel\\FrmAddNewReservation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-01-25T19:29:40.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrmAddNewReservation.cs",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAddNewReservation.cs",
+              "RelativeDocumentMoniker": "Hotel\\FrmAddNewReservation.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAddNewReservation.cs",
+              "RelativeToolTip": "Hotel\\FrmAddNewReservation.cs",
+              "ViewState": "AQIAAPsAAAAAAAAAAAAcwBoBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-01-25T19:29:40.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmManageReversation.cs",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmManageReversation.cs",
+              "RelativeDocumentMoniker": "Hotel\\frmManageReversation.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmManageReversation.cs",
+              "RelativeToolTip": "Hotel\\frmManageReversation.cs",
+              "ViewState": "AQIAAIcAAAAAAAAAAAAmwJYAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-01-25T19:29:40.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FrmAddNewRoom.cs",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAddNewRoom.cs",
+              "RelativeDocumentMoniker": "Hotel\\FrmAddNewRoom.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAddNewRoom.cs",
+              "RelativeToolTip": "Hotel\\FrmAddNewRoom.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwEgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T19:29:40.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmPersonnelMang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmPersonnelMang.cs",
+              "RelativeDocumentMoniker": "Hotel\\FrmPersonnelMang.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmPersonnelMang.cs [Design]",
+              "RelativeToolTip": "Hotel\\FrmPersonnelMang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T19:29:40.448Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmLoginScreen.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmLoginScreen.cs",
+              "RelativeDocumentMoniker": "Hotel\\frmLoginScreen.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmLoginScreen.cs [Design]",
+              "RelativeToolTip": "Hotel\\frmLoginScreen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T19:29:40.449Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmHome.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmHome.cs",
+              "RelativeDocumentMoniker": "Hotel\\frmHome.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmHome.cs [Design]*",
+              "RelativeToolTip": "Hotel\\frmHome.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T19:29:40.451Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmAddNewRoom.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAddNewRoom.cs",
+              "RelativeDocumentMoniker": "Hotel\\FrmAddNewRoom.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAddNewRoom.cs [Design]",
+              "RelativeToolTip": "Hotel\\FrmAddNewRoom.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T19:29:40.802Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmManageRoom.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmManageRoom.cs",
+              "RelativeDocumentMoniker": "Hotel\\frmManageRoom.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmManageRoom.cs [Design]",
+              "RelativeToolTip": "Hotel\\frmManageRoom.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T19:29:40.81Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmAboutSystem.cs",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAboutSystem.cs",
+              "RelativeDocumentMoniker": "Hotel\\FrmAboutSystem.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAboutSystem.cs",
+              "RelativeToolTip": "Hotel\\FrmAboutSystem.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAwwCAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-01-25T19:29:40.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmAddNewEmployee.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAddNewEmployee.cs",
+              "RelativeDocumentMoniker": "Hotel\\FrmAddNewEmployee.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\source\\repos\\Hotel\\Hotel\\FrmAddNewEmployee.cs [Design]",
+              "RelativeToolTip": "..\\..\\source\\repos\\Hotel\\Hotel\\FrmAddNewEmployee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-01-25T19:29:40.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmAboutSystem.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAboutSystem.cs",
+              "RelativeDocumentMoniker": "Hotel\\FrmAboutSystem.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\source\\repos\\Hotel\\Hotel\\FrmAboutSystem.cs [Design]",
+              "RelativeToolTip": "..\\..\\source\\repos\\Hotel\\Hotel\\FrmAboutSystem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-01-25T19:29:40.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmPersonnelMang.cs",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmPersonnelMang.cs",
+              "RelativeDocumentMoniker": "Hotel\\FrmPersonnelMang.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmPersonnelMang.cs",
+              "RelativeToolTip": "Hotel\\FrmPersonnelMang.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T19:29:40.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmAddNewEmployee.cs",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAddNewEmployee.cs",
+              "RelativeDocumentMoniker": "Hotel\\FrmAddNewEmployee.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAddNewEmployee.cs",
+              "RelativeToolTip": "Hotel\\FrmAddNewEmployee.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAAmwEkAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-01-25T19:29:40.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmAccountMang.cs",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAccountMang.cs",
+              "RelativeDocumentMoniker": "Hotel\\FrmAccountMang.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAccountMang.cs",
+              "RelativeToolTip": "Hotel\\FrmAccountMang.cs",
+              "ViewState": "AQIAAD0AAAAAAAAAAAAuwF4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-01-25T19:29:40.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FrmAccountMang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAccountMang.cs",
+              "RelativeDocumentMoniker": "Hotel\\FrmAccountMang.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\source\\repos\\Hotel\\Hotel\\FrmAccountMang.cs [Design]",
+              "RelativeToolTip": "..\\..\\source\\repos\\Hotel\\Hotel\\FrmAccountMang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-01-25T19:29:40.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmManageRoom.cs",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmManageRoom.cs",
+              "RelativeDocumentMoniker": "Hotel\\frmManageRoom.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmManageRoom.cs",
+              "RelativeToolTip": "Hotel\\frmManageRoom.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAcwHEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T19:29:40.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmHome.cs",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmHome.cs",
+              "RelativeDocumentMoniker": "Hotel\\frmHome.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmHome.cs*",
+              "RelativeToolTip": "Hotel\\frmHome.cs*",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T19:29:40.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmLoginScreen.cs",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmLoginScreen.cs",
+              "RelativeDocumentMoniker": "Hotel\\frmLoginScreen.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\frmLoginScreen.cs",
+              "RelativeToolTip": "Hotel\\frmLoginScreen.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAAC8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T19:29:40.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\Program.cs",
+              "RelativeDocumentMoniker": "Hotel\\Program.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\Program.cs",
+              "RelativeToolTip": "Hotel\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwBMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T19:29:40.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FrmAddNewReservation.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAddNewReservation.Designer.cs",
+              "RelativeDocumentMoniker": "Hotel\\FrmAddNewReservation.Designer.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\FrmAddNewReservation.Designer.cs",
+              "RelativeToolTip": "Hotel\\FrmAddNewReservation.Designer.cs",
+              "ViewState": "AQIAAMMBAAAAAAAAAAAQwMkBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2025-01-25T19:29:40.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Rooms.cs",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\Model\\Rooms.cs",
+              "RelativeDocumentMoniker": "Hotel\\Model\\Rooms.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\Model\\Rooms.cs",
+              "RelativeToolTip": "Hotel\\Model\\Rooms.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T19:29:40.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Reservationss.cs",
+              "DocumentMoniker": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\Model\\Reservationss.cs",
+              "RelativeDocumentMoniker": "Hotel\\Model\\Reservationss.cs",
+              "ToolTip": "C:\\Users\\AlShaheen\\Desktop\\Hotel\\Hotel\\Model\\Reservationss.cs",
+              "RelativeToolTip": "Hotel\\Model\\Reservationss.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAcwBcAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T19:29:40.828Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
